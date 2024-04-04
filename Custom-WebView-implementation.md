@@ -10,7 +10,7 @@
 
 # Chrome WebView problems
 - If the app crashes on startup, open the Chrome app in the background and try again.
-- Not all Chrome versions supports WebView. You must install the one I share above.
+- Not all Chrome versions supports WebView. You must install the one I share above. You may need to uninstall the one in your device first.
 
 # Found bugs/issues?
 Report bugs in [issue #55](https://github.com/redphx/better-xcloud-android/issues/55) (along with Logcat).
