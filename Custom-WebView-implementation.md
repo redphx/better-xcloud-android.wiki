@@ -13,4 +13,4 @@
 - Not all Chrome versions supports WebView. You must install the one I share above. You may need to uninstall the one in your device first.
 
 # Found bugs/issues?
-Report bugs in [issue #55](https://github.com/redphx/better-xcloud-android/issues/55) (along with Logcat).
+Report bugs in [issue #55](https://github.com/redphx/better-xcloud-android/issues/55) (along with [Logcat](https://www.xda-developers.com/how-to-take-logs-android/)).
