@@ -6,5 +6,7 @@
 3. Close the app completetly and re-open it.
 4. If the app crashes on startup, open it again for a few more times and it will open the Settings so you can change the WebView.
 
+![telegram-cloud-photo-size-5-6084524231321828069-x](https://github.com/redphx/better-xcloud-android/assets/96280/dde820df-8db0-44ff-a28d-e1b089755687)
+
 # Found bugs/issues?
 Report bugs in [issue #55](https://github.com/redphx/better-xcloud-android/issues/55) (along with Logcat).
