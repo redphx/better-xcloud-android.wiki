@@ -1,0 +1,1 @@
+https://www.apkmirror.com/apk/google-inc/chrome/chrome-123-0-6312-81-release/
