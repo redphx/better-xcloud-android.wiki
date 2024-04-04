@@ -8,5 +8,9 @@
 
 ![telegram-cloud-photo-size-5-6084524231321828069-x](https://github.com/redphx/better-xcloud-android/assets/96280/dde820df-8db0-44ff-a28d-e1b089755687)
 
+# Chrome WebView problems
+- If the app crashes on startup, open the Chrome app in the background and try again.
+- Not all Chrome versions supports WebView. You must install the one I share above.
+
 # Found bugs/issues?
 Report bugs in [issue #55](https://github.com/redphx/better-xcloud-android/issues/55) (along with Logcat).
