@@ -1,7 +1,7 @@
 # How to
 > [!note]
-> This change only applies to the Better xCloud app. Your device still uses the default WebView implementation.
-
+> - This change only applies to the Better xCloud app. Your device still uses the default WebView implementation.
+> - Not all browsers can be selectable. If you don't see it in the list, it means that browser/version isn't supported.
 
 1. Install the WebView provider you want to use:
     - Android System WebView: [APKMirror](https://www.apkmirror.com/apk/google-inc/android-system-webview/)  
