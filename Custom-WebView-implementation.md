@@ -10,8 +10,8 @@ Make sure you're using the latest version of Better xCloud app.
     - Android System WebView: [APKMirror](https://www.apkmirror.com/apk/google-inc/android-system-webview/)  
     <!-- - Chrome: [APKMirror](https://www.apkmirror.com/apk/google-inc/chrome/chrome-123-0-6312-81-release/) (you must install this version, the version on Play Store doesn't work) -->
     - DivestOS Mulch WebView: [(info)](https://divestos.org/pages/our_apps#mull)
-        - 32-bit: https://gitlab.com/divested-mobile/mulch/-/blob/master/prebuilt/arm/webview.apk
-        - 64-bit: https://gitlab.com/divested-mobile/mulch/-/blob/master/prebuilt/arm64/webview.apk
+        - 32-bit: https://gitlab.com/divested-mobile/mulch/-/raw/master/prebuilt/arm/webview.apk
+        - 64-bit: https://gitlab.com/divested-mobile/mulch/-/raw/master/prebuilt/arm64/webview.apk
 
 2. Open Better xCloud Android app > `Settings` > `WebView implementation` > pick the new WebView.
 3. ⚠️ Close the app completly (force close) and re-open it.
