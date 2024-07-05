@@ -9,9 +9,14 @@ Make sure you're using the latest version of Better xCloud app.
 1. Install the WebView provider you want to use:
     - Android System WebView: [APKMirror](https://www.apkmirror.com/apk/google-inc/android-system-webview/)  
     <!-- - Chrome: [APKMirror](https://www.apkmirror.com/apk/google-inc/chrome/chrome-123-0-6312-81-release/) (you must install this version, the version on Play Store doesn't work) -->
-    - DivestOS Mulch WebView: [(info)](https://divestos.org/pages/our_apps#mull)
+    - [DivestOS Mulch WebView](https://divestos.org/pages/our_apps#mull)
         - 32-bit: https://gitlab.com/divested-mobile/mulch/-/raw/master/prebuilt/arm/webview.apk
         - 64-bit: https://gitlab.com/divested-mobile/mulch/-/raw/master/prebuilt/arm64/webview.apk
+    - [Thorium](https://github.com/Alex313031/Thorium):
+        - 32-bit: https://github.com/Alex313031/Thorium-Android/releases/download/M124.0.6367.218/SystemWebView_arm32.apk
+        - 64-bit: https://github.com/Alex313031/Thorium-Android/releases/download/M124.0.6367.218/SystemWebView_arm64.apk
+        - Shown as `Android System WebView...`
+        - (this WebView won't work if you alread have a `com.android.webview` app on your device)
 
 2. Open Better xCloud Android app > `Settings` > `WebView implementation` > pick the new WebView.
 3. ⚠️ Close the app completly (force close) and re-open it.
@@ -22,8 +27,10 @@ Make sure you're using the latest version of Better xCloud app.
 # Enable ignore-gpu-blocklist flag
 This step is optional, but it may improve the performance on your device.
 
-1. Install Mulch WebView and set it as default WebView.
-2. Click on `WebView DevTools`, then pick Mulch's WebView DevTools (the one with yellow icon)
+1. Install either Mulch or Thorium and set it as default WebView.
+2. Click on `WebView DevTools`, then pick Mulch/Thorium's WebView DevTools:
+   - Mulch: the one with yellow icon in screenshot
+   - Thorium: select `Android System WebView` with the blue globe icon
 
 ![image](https://github.com/redphx/better-xcloud-android/assets/96280/e2be422a-d30f-426b-9039-f78ae89d52ce)
 
