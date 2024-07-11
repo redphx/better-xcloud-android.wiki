@@ -6,6 +6,9 @@ Only tested on CCwGTV 4k, hopefully it still applies to other devices
 - Before: choppy video and sound, even at 720p/Low.
 - Now: playable at 720p/High/60fps. Can even play at 1080p, but the device gets hot quickly and throttles the performance.
 
+## Confirmed working on other devices:
+- Xiaomi TV Box 4K 2nd gen
+
 ## Steps to setup:
 1. Install [Android app](https://github.com/redphx/better-xcloud-android/releases/latest)  
 2. Install [Thorium WebView](https://github.com/Alex313031/Thorium-Android/releases/download/M124.0.6367.218/SystemWebView_arm64.apk)  
