@@ -12,9 +12,10 @@ Only tested on CCwGTV 4k, hopefully it still applies to other devices
     > If you're using this guide on another device, you may not be able to install this WebView if the device's System WebView package name is also `com.android.webview`. In that case you can continue with the guide using the default System WebView, but don't expect having the same result.
 3. Open `Better xCloud app > App settings`
 4. Enable `Force low-latency audio`
-5. Change `WebView implementation` to `Android System WebView 124.0.6367.218` (this one is Thorium WebView)
-6. Open `WebView DevTools`, then select the `Android System WebView` with the blue globe icon > Just once.
-7. Inside `WebView DevTools` screen, switch to `Flags` tab, then change these flags to:
+5. `Better xCloud script variant > Beta`
+6. Change `WebView implementation` to `Android System WebView 124.0.6367.218` (this one is Thorium WebView)
+7. Open `WebView DevTools`, then select the `Android System WebView` with the blue globe icon > Just once.
+8. Inside `WebView DevTools` screen, switch to `Flags` tab, then change these flags to:
     - ignore-gpu-blocklist: `✅ Enabled`
     - WebViewSurfaceControl: `✅ Enabled`
     - WebViewThreadSafeMedia: `✅ Enabled`
@@ -24,12 +25,12 @@ Only tested on CCwGTV 4k, hopefully it still applies to other devices
     - WebRtcCombinedNetworkAndWorkerThread: `❌ Disabled`  
 
     *(some of these flags may be not neccessary)*
-8. Force close Better xCloud app, then re-open it.
-9. Set these Better xCloud script's settings:  
+9. Force close Better xCloud app, then re-open it.
+10. Set these Better xCloud script's settings:  
     - Resolution: `720p`
     - Visual quality: `High`
     - Disable xCloud analytics: `Enable`
     - User-Agent: `Meta Quest VR`
    
     Save and reload the site
-10. Done. Now you can play a game and see the result.
+11. Done. Now you can play a game and see the result.
