@@ -18,7 +18,7 @@ Only tested on CCwGTV 4k, hopefully it still applies to other devices
 4. Enable `Force low-latency audio`
 5. `Better xCloud script variant > Beta`
 6. Change `WebView implementation` to `Android System WebView 124.0.6367.218` (this one is Thorium WebView)
-7. Open `WebView DevTools`, then select the `Android System WebView` with the blue globe icon > Just once.
+7. Open `WebView DevTools`, then select the `Android System WebView` with the blue globe icon > `Just once`.
 8. Inside `WebView DevTools` screen, switch to `Flags` tab, then change these flags to:
     - ignore-gpu-blocklist: `✅ Enabled`
     - WebViewSurfaceControl: `✅ Enabled`
