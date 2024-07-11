@@ -1,3 +1,5 @@
+> [Why does the performance suck on Android TV?](https://better-xcloud.github.io/android/#faq)
+
 Only tested on CCwGTV 4k, hopefully it still applies to other devices
 
 ## Result:
