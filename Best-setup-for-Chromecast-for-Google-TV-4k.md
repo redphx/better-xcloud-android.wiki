@@ -9,7 +9,8 @@ Only tested on CCwGTV 4k, hopefully it still applies to other devices
 ## Steps to setup:
 1. Install [Android app](https://github.com/redphx/better-xcloud-android/releases/latest)  
 2. Install [Thorium WebView](https://github.com/Alex313031/Thorium-Android/releases/download/M124.0.6367.218/SystemWebView_arm64.apk)  
-    > If you're using this guide on another device, you may not be able to install this WebView if the device's System WebView package name is also `com.android.webview`. In that case you can continue with the guide using the default System WebView, but don't expect having the same result.
+    > Install [this app](https://github.com/Alex313031/Thorium-Android/releases/download/M124.0.6367.218/SystemWebView_arm32.apk) instead if your device is 32bit.
+    > If you can't install the app, make sure there is no app with `com.android.webview` as package name. Uninstall it and try again if it's not a System app. Otherwise case you can continue with the guide using the default System WebView, but don't expect having the same result.
 3. Open `Better xCloud app > App settings`
 4. Enable `Force low-latency audio`
 5. `Better xCloud script variant > Beta`
